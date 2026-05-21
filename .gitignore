@@ -1,0 +1,19 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment folders
+.venv/
+venv/
+env/
+ENV/
+
+# Apify local development storage
+.apify/
+apify_storage/
+storage/
+
+# IDE settings
+.vscode/
+.idea/

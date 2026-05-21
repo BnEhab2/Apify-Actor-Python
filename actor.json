@@ -1,0 +1,24 @@
+{
+    "actorSpecification": 1,
+    "name": "apify-actor-python-google-maps",
+    "title": "Google Maps Lead Scraper in Python",
+    "description": "Dynamic web scraper built in Python utilizing Playwright to extract leads, phone numbers, and coordinates from Google Maps.",
+    "version": "1.0.0",
+    "dockerfile": "./Dockerfile",
+    "input": {
+        "title": "Google Maps Scraper Input Schema",
+        "type": "object",
+        "schemaVersion": 1,
+        "properties": {
+            "search_query": {
+                "title": "Search Query",
+                "type": "string",
+                "description": "The search query to enter in Google Maps (e.g. coffee in international city dubai UAE)",
+                "prefill": "coffee in international city dubai UAE"
+            }
+        },
+        "required": [
+            "search_query"
+        ]
+    }
+}
